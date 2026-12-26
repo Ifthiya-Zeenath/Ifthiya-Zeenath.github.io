@@ -1,0 +1,71 @@
+/* Design Tokens — Dark Editorial Aesthetic */
+:root {
+  /* Color Palette: Charcoal surfaces */
+  --color-bg-canvas: #111214;
+  --color-bg-surface: #17191c;
+  --color-bg-elevated: #1e2126;
+
+  /* Color Palette: Warm white typography */
+  --color-text-primary: #f2efe9;
+  --color-text-secondary: #b9b5ad;
+  --color-text-muted: #8a867e;
+
+  /* Color Palette: Subtle teal accents */
+  --color-accent: #5cb8b2;
+  --color-accent-hover: #74cbc5;
+  --color-accent-soft: rgba(92, 184, 178, 0.12);
+  --color-accent-border: rgba(92, 184, 178, 0.32);
+
+  /* Borders & dividers */
+  --color-border-subtle: rgba(242, 239, 233, 0.09);
+  --color-border-default: rgba(242, 239, 233, 0.16);
+
+  /* Typography */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    'Helvetica Neue', Arial, sans-serif;
+  --font-serif: 'Newsreader', Georgia, Cambria, 'Times New Roman', serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco,
+    Consolas, monospace;
+
+  /* Fluid Type Scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: clamp(1.5rem, 2.4vw, 2rem);
+  --text-3xl: clamp(2rem, 3.6vw, 2.75rem);
+  --text-display: clamp(2.5rem, 5.4vw, 4.25rem);
+
+  /* Line Heights */
+  --leading-tight: 1.12;
+  --leading-snug: 1.3;
+  --leading-normal: 1.6;
+  --leading-relaxed: 1.75;
+
+  /* Spacing Scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-8: 3rem;
+  --space-10: 4rem;
+  --space-12: 5.5rem;
+  --space-16: 7.5rem;
+
+  /* Layout */
+  --container-max: 68rem;
+  --container-pad: clamp(1.25rem, 4vw, 2.5rem);
+
+  /* Radii */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 150ms var(--ease-out);
+  --transition-base: 240ms var(--ease-out);
+}
